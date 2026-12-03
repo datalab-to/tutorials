@@ -6,11 +6,11 @@
   <strong>State of the Art models for Document Intelligence</strong>
 </p>
 <p align="center">
-  <a href="https://discord.gg/KuZwXNGnfH"><img src="https://img.shields.io/badge/Discord-Join%20us-5865F2?logo=discord&logoColor=white" alt="Discord"></a>
+  <a href="https://www.datalab.to/community?utm_source=gh-tutorials&utm_medium=readme"><img src="https://img.shields.io/badge/Slack-Join%20the%20community-4A154B?logo=slack&logoColor=white" alt="Slack"></a>
 </p>
 <p align="center">
   <a href="https://www.datalab.to"><img src="https://img.shields.io/badge/Homepage-datalab.to-blue" alt="Homepage"></a>
-  <a href="https://documentation.datalab.to"><img src="https://img.shields.io/badge/Docs-Read%20the%20docs-blue" alt="Docs"></a>
+  <a href="https://docs.datalab.to"><img src="https://img.shields.io/badge/Docs-Read%20the%20docs-blue" alt="Docs"></a>
   <a href="https://www.datalab.to/playground"><img src="https://img.shields.io/badge/Playground-Try%20it-orange" alt="Public Playground"></a>
 </p>
 
@@ -41,3 +41,7 @@ To try Datalab without code, use the [public playground](https://www.datalab.to/
 | Folder | Description |
 |---|---|
 | [nvidia-extraction-sample](nvidia-extraction-sample) | A small extraction benchmark. It has one NVIDIA earnings release and two schemas that ask for the same four numbers. One schema asks for non-GAAP (generally accepted accounting principles) diluted EPS (earnings per share). The other asks for "diluted EPS", which can mean GAAP or non-GAAP. The example runs Datalab extraction on both schemas and scores each answer against a gold answer with [omni-extract-bench](https://github.com/datalab-to/omni_extract_bench). |
+
+## Community
+
+Join the [Datalab Slack community](https://www.datalab.to/community?utm_source=gh-tutorials&utm_medium=readme) to ask questions, share what you're building and hear about new releases. Report bugs and request features in [GitHub issues](https://github.com/datalab-to/tutorials/issues).
