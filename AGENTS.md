@@ -28,6 +28,8 @@ uv run python run.py                  # calls the Datalab API; needs DATALAB_API
 
 - Follow the [org guide](https://github.com/datalab-to/.github/blob/main/CONTRIBUTING.md). Write
   PR descriptions with the headings in the PR template.
+- Title PRs as Conventional Commits, `<type>(<scope>): <description>`; the guide lists the types.
+  PRs are squash-merged, so the title becomes the commit message.
 - Keep each PR to one change, usually one example. Don't reformat unrelated files.
 - A new example gets its own folder with a README, a `pyproject.toml` and a `uv.lock`, and a row in
   the Examples table in the top-level README.
