@@ -3,7 +3,7 @@
 </p>
 <h1 align="center">Datalab</h1>
 <p align="center">
-  <strong>State of the Art models for Document Intelligence</strong>
+  <strong>State of the art models for document intelligence</strong>
 </p>
 <p align="center">
   <a href="https://www.datalab.to/community?utm_source=gh-tutorials&utm_medium=readme"><img src="https://img.shields.io/badge/Slack-Join%20the%20community-4A154B?logo=slack&logoColor=white" alt="Slack"></a>
